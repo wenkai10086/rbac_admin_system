@@ -633,24 +633,21 @@ curl -s -X POST http://localhost:8080/api/reservations/<预约ID>/approve \
 
 ## 14. 版本管理（GitHub / GitLab）
 
-> **待补充**：需要将仓库推送到 GitHub 或 GitLab，并把仓库设置为对教师/助教可见（Public 或添加协作者），然后将地址填在这里。
+仓库已托管在 GitHub，公开可访问（教师/助教可直接打开，无需添加协作者）：
 
 ```
-仓库地址：【待填写，例如 https://github.com/<你的账号>/rbac-admin】
-访问权限：Public（或已邀请教师/助教账号为成员）
+仓库地址：https://github.com/wenkai10086/rbac_admin_system
+访问权限：Public
 默认分支：main
 ```
 
-本地仓库初始化命令（安装 Git 后执行）：
+克隆命令：
 
 ```bash
-git init
-git add .
-git commit -m "feat: RBAC 权限管理后台系统（Spring Boot 3 + Vue 3）"
-git branch -M main
-git remote add origin <你的仓库地址>
-git push -u origin main
+git clone https://github.com/wenkai10086/rbac_admin_system.git
 ```
+
+> 仓库中不包含数据库文件（`backend/data/`）、构建产物（`target/`、`dist/`）、依赖（`node_modules/`）与本地工具目录，克隆后按第 9 节步骤启动即可自动建库。
 
 ---
 
