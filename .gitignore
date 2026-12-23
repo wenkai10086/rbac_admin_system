@@ -1,0 +1,24 @@
+# 后端
+backend/target/
+backend/data/
+*.log
+
+# 前端
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# 系统
+.DS_Store
+Thumbs.db
+
+# 临时工具目录（本机 Node 运行时、安装包、日志等，不纳入版本库）
+.tools/
+
+# IDE / AI 工具本地配置（含附件、MCP 配置，不入库）
+.trae/
