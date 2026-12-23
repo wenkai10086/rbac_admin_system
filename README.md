@@ -400,7 +400,7 @@ erDiagram
 7. **H2 单文件数据库**：适合演示与单机部署，不适合多实例并发写入。
 8. **无单元测试**：通过接口验收脚本（见第 11 节）完成功能验证，未编写 JUnit 用例。
 9. **未实现文件上传、导出 Excel、操作日志可视化图表** 等扩展功能。
-10. **版本管理**：项目已完成本地 Git 提交（`main` 分支），正在等待 GitHub 账号授权后推送到公开仓库，仓库地址见第 14 节（当前为占位）。
+10. **版本管理**：项目已完成 Git 提交并推送到**私有**仓库 `wenkai10086/rbac_admin_system`（`main` 分支），教师 / 助教需由 owner 添加为协作者后访问，详见第 14 节。
 
 ---
 
@@ -633,15 +633,16 @@ curl -s -X POST http://localhost:8080/api/reservations/<预约ID>/approve \
 
 ## 14. 版本管理（GitHub / GitLab）
 
-仓库已托管在 GitHub，公开可访问（教师/助教可直接打开，无需添加协作者）：
+仓库已托管在 GitHub，当前为**私有仓库**（Private）：教师 / 助教需要由仓库 owner（`wenkai10086`）在 GitHub 的
+Settings → Collaborators 中邀请为协作者，接受邀请并登录对应账号后才能访问。
 
 ```
 仓库地址：https://github.com/wenkai10086/rbac_admin_system
-访问权限：Public
+访问权限：Private（需 owner 添加协作者后访问）
 默认分支：main
 ```
 
-克隆命令：
+协作者被添加后，用其账号登录并克隆（首次会要求输入 GitHub 账号凭据 / PAT）：
 
 ```bash
 git clone https://github.com/wenkai10086/rbac_admin_system.git
